@@ -1,20 +1,20 @@
 {
-  "name": "splines",
-  "package": "splines",
-  "version": "1.0.0",
-  "title": "مكتبة splines — مكتبة splines للغة APL للغة APL",
-  "description": "مكتبة splines للغة APL. كلمات عربية للغة APL تلف حزمة splines.",
-  "entry": "splines_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "splines"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "splines"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-splines"
+ "name": "splines",
+ "package": "splines",
+ "version": "1.0.0",
+ "title": "مكتبة splines للغة APL",
+ "description": "مكتبة splines للغة APL. كلمات عربية للغة APL تلف حزمة splines.",
+ "entry": "splines_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "splines"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "splines"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-splines"
 }
